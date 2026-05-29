@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT Sinar Multi Packaging</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f4f7f2;
+      color: #222;
+      line-height: 1.7;
+    }
+
+    header {
+      background: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      flex-wrap: wrap;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .logo-area img {
+      width: 90px;
+    }
+
+    .logo-text h1 {
+      font-size: 38px;
+      line-height: 1;
+      font-weight: 700;
+    }
+
+    .logo-text .green {
+      color: #1f8a2b;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .btn-nav {
+      background: #1f8a2b;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 720px;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      overflow: hidden;
+      background: #f5f5f5;
+    }
+
+    .hero-content {
+      max-width: 650px;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-size: 68px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero-content span {
+      color: #1f8a2b;
+    }
+
+    .hero-content p {
+      font-size: 24px;
+      margin-bottom: 35px;
+    }
+
+    .hero-image {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 55%;
+      height: 100%;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-buttons a {
+      text-decoration: none;
+      padding: 16px 30px;
+      border-radius: 14px;
+      color: white;
+      font-weight: 600;
+    }
+
+    .orange-btn {
+      background: #ff7a00;
+    }
+
+    .green-btn {
+      background: #1f8a2b;
+    }
+
+    section {
+      padding: 60px;
+    }
+
+    .section-title {
+      font-size: 42px;
+      margin-bottom: 40px;
+      color: #1f5c2c;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 25px;
+    }
+
+    .card-content h3 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #1f5c2c;
+    }
+
+    .card-content p {
+      font-size: 18px;
+      color: #444;
+    }
+
+    .benefit {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      margin-top: 20px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+
+    .benefit ul {
+      padding-left: 20px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #1f5c2c;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    footer img {
+      width: 120px;
+      margin-bottom: 20px;
+    }
+
+    footer h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    @media(max-width: 900px) {
+      .hero {
+        padding: 40px 20px;
+      }
+
+      .hero-image {
+        opacity: 0.2;
+        width: 100%;
+      }
+
+      .hero-content h1 {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+
+  <div class="logo-area">
+    <img src="logo.png" alt="Logo PT Sinar Multi Packaging">
+
+    <div class="logo-text">
+      <h1 class="green">PT SINAR</h1>
+      <h1>MULTI PACKAGING</h1>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#produk">Produk</a>
+    <a href="#berita">Berita</a>
+    <a href="#kontak">Kontak</a>
+    <a href="#kontak" class="btn-nav">Hubungi Kami</a>
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+    <h1>
+      Solusi Mesin Packaging
+      <span>Terpercaya & Berkualitas</span>
+    </h1>
+
+    <p>
+      PT Sinar Multi Packaging menyediakan mesin pengemasan modern untuk mendukung produktivitas UMKM dan industri Anda.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#produk" class="orange-btn">Lihat Produk</a>
+      <a href="#kontak" class="green-btn">Konsultasi Gratis</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=1600&auto=format&fit=crop" alt="Mesin Packaging">
+  </div>
+
+</section>
+
+<section id="produk">
+
+  <h2 class="section-title">Produk Unggulan</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Mesin Packaging Otomatis</h3>
+        <p>
+          Cocok untuk pengemasan makanan, minuman, bubuk, dan produk UMKM lainnya.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Ribbon Mixer</h3>
+        <p>
+          Mesin pencampur bahan kapasitas besar dengan hasil lebih merata dan efisien.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Mesin Custom Industri</h3>
+        <p>
+          Melayani pembuatan mesin custom sesuai kebutuhan produksi perusahaan Anda.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="berita" style="background:#f4f7f2;">
+
+  <h2 class="section-title">Berita & Trial Mesin</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Trial Mesin Susu MBG</h3>
+        <p>
+          Proses trial langsung bersama customer dengan hasil pengemasan lebih cepat, higienis, dan presisi.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Pengiriman Mesin</h3>
+        <p>
+          Pengiriman mesin industri ke berbagai kota dengan layanan after sales terpercaya.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="benefit">
+
+    <h2 class="section-title">Benefit Customer</h2>
+
+    <ul>
+      <li>Garansi sparepart mesin</li>
+      <li>Garansi perbaikan mesin</li>
+      <li>Konsultasi gratis sesuai kebutuhan usaha</li>
+      <li>After sales support terpercaya</li>
+      <li>Mesin bisa custom sesuai kebutuhan produksi</li>
+    </ul>
+
+  </div>
+
+</section>
+
+<footer id="kontak">
+
+  <img src="logo.png" alt="Logo Footer">
+
+  <h2>PT Sinar Multi Packaging</h2>
+
+  <p>📍 Jl. Bungurasih Barat No. 2, Kecamatan Waru, Kabupaten Sidoarjo</p>
+  <p>📞 0813-3163-3212</p>
+  <p>📧 sinarmultipackaging@gmail.com</p>
+  <p>🌐 https://mesinpengemassachet.com/</p>
+
+  <p style="margin-top:20px;">
+    © 2026 PT Sinar Multi Packaging
+  </p>
+
+</footer>
+
+</body>
+</html>
